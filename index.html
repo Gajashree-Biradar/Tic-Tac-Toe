@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-Tac-Toe Pro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- Theme Toggle -->
+    <button id="theme-btn" class="theme-toggle" title="Toggle theme">🌙</button>
+
+    <!-- Mode Selection -->
+    <div class="mode-container" id="mode-container">
+      <div class="mode-header">
+        <h1>Tic‑Tac‑<span>Toe</span></h1>
+        <p class="mode-subtitle">Choose how you want to play</p>
+      </div>
+      <div class="mode-buttons">
+        <button class="mode-btn" data-mode="pvp">
+          <span class="mode-icon">👥</span>
+          <span class="mode-text">Player vs Player</span>
+          <span class="mode-desc">Play with a friend</span>
+        </button>
+        <button class="mode-btn" data-mode="ai">
+          <span class="mode-icon">🤖</span>
+          <span class="mode-text">Player vs AI</span>
+          <span class="mode-desc">Challenge the computer</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Winner Message -->
+    <div class="msg-container hide">
+      <div class="confetti-container" id="confetti"></div>
+      <div class="win-card">
+        <span class="win-emoji" id="win-emoji">🎉</span>
+        <p id="msg">Winner</p>
+        <p class="win-subtitle" id="win-subtitle">What a game!</p>
+        <button id="new-btn">Play Again</button>
+      </div>
+    </div>
+
+    <!-- Main Game -->
+    <main class="hide" id="game-main">
+      <div class="header">
+        <h1>Tic‑Tac‑<span>Toe</span></h1>
+        <div class="game-mode-badge" id="mode-badge">Player vs Player</div>
+      </div>
+
+      <!-- Scoreboard -->
+      <div class="scoreboard">
+        <div class="score-item player-x">
+          <span class="player-label">Player X</span>
+          <span class="score" id="score-x">0</span>
+        </div>
+        <div class="score-item draws">
+          <span class="player-label">Draws</span>
+          <span class="score" id="score-draw">0</span>
+        </div>
+        <div class="score-item player-o">
+          <span class="player-label">Player O</span>
+          <span class="score" id="score-o">0</span>
+        </div>
+      </div>
+
+      <!-- Turn Indicator -->
+      <div class="turn-indicator">
+        <span id="turn-text">Player O's Turn</span>
+      </div>
+
+      <!-- Board -->
+      <div class="container">
+        <div class="game">
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+          <button class="box"></button>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="action-buttons">
+        <button id="reset-btn">↺ Reset</button>
+        <button id="change-mode-btn">⇄ Mode</button>
+        <button id="clear-scores-btn">🗑 Clear</button>
+      </div>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
