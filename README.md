@@ -45,3 +45,23 @@ Player O score
 Draw count
 
 Clear scores option available
+
+## 🛠️ Technologies Used
+
+HTML5
+
+CSS3 (Custom properties, animations, responsive design)
+
+JavaScript (Vanilla JS)
+
+## ▶️ How to Run the Project
+
+1. Download or clone the repository
+
+2. Open the folder
+
+3. Double click on index.html
+
+4. Play the game 🎉
+
+No installation required.
