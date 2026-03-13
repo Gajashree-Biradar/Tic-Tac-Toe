@@ -78,3 +78,8 @@ JavaScript (Vanilla JS)
 4. Play the game 🎉
 
 No installation required.
+
+### 👨‍💻 Author
+
+Developed as a simple web development project to practice JavaScript DOM manipulation and game logic.
+
